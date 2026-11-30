@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sand" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agile Brax: AI and production planning for manufacturers</title>
+<meta name="description" content="A consultancy that designs and delivers AI projects, advanced production scheduling and management dashboards for factories, with its own products in the same field.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agile Brax: AI and production planning for manufacturers">
+<meta property="og:description" content="From the factory schedule to the month's result.">
+<meta property="og:image" content="../share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#fff9ee">
+<meta name="theme-color" content="#0c261e" media="(prefers-color-scheme: dark)">
+<link rel="alternate" hreflang="pt-BR" href=".././">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="es" href="../es/">
+<!-- <link rel="canonical" href="https://[domínio da Agile Brax]/en/"> -->
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<!-- the theme the visitor chose last time, before the first paint (assets/site.js keeps it) -->
+<script>try{var t=localStorage.getItem('abx-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../assets/icons/icon.css">
+<!-- start.mjs brand --page software --bg "#FFF9EE" --ink "#12372B" --accent "#E8A030" --surface "#FCEAC4" --muted "#4D5F55" --type archivo --radius soft --force
+     (Archivo is the owner's choice, docs/DECISIONS.md; the text face and the mono are the brand's IBM Plex, the width the owner's 125%) -->
+<style>
+:root {
+  --p-bg: #fff9ee; --p-surface: #fceac4; --p-ink: #12372b; --p-muted: #4d5f55;
+  --p-accent: #e8a030; --p-accent-ink: #12372b; --p-action: #12372b; --p-action-ink: #fff9ee;
+  --p-inv-bg: #12372b; --p-inv-surface: #224337; --p-inv-ink: #fff9ee; --p-inv-muted: #a6b0a4;
+  --p-inv-accent: #e8a030; --p-inv-accent-ink: #12372b; --p-inv-action: #e8a030; --p-inv-action-ink: #12372b;
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --display-stretch: 125%;
+  --ly-scale: 0.9;
+}
+</style>
+<link rel="stylesheet" href="../assets/ui/base.css">
+<link rel="stylesheet" href="../assets/ui/notify/fragment.css">
+<link rel="stylesheet" href="../assets/ui/checklist/fragment.css">
+<link rel="stylesheet" href="../assets/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="../assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="../assets/moments/moments.js">
+<link rel="modulepreload" href="../assets/moments/lib.js">
+<link rel="modulepreload" href="../assets/moments/letters-assemble/moment.js">
+<script>document.documentElement.classList.add('sc-js');setTimeout(()=>document.documentElement.classList.add('sc-safe'),2500)</script>
+<link rel="stylesheet" href="../assets/scenes/scenes.css">
+<link rel="stylesheet" href="../assets/scenes/parts-lock-into-the-whole/scene.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<!-- type: software (a consultancy that sells AI work and builds its own software; owner's decision, docs/DECISIONS.md)
+     deal: hero collage, nav nav-centre, close close-type, footer footer-statement, rhythm space, buttons arrow, mark: the client's ABX logo
+     palette: start.mjs brand with the owner's Ouro & Floresta, a dark grade by the system or a click; type archivo (forced: the owner's choice)
+     effect: the big scene parts-lock-into-the-whole in #aps (dealt); no shader ground beside it (effects-usage.md)
+     moments: letters-assemble in #resultado
+     loops: the hero's small card; the three service cards (all three, the owner's ask); the method panel
+     languages: this page is written by site/src/build.mjs from site/src/page.html and site/src/i18n/*.json: edit those, never the output -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top" aria-label="Agile Brax"><svg class="abx" viewBox="0 0 110.57 40" aria-hidden="true"><path fill="currentColor" d="M0 40V39.4L1.51 38.85Q2.72 38.37 3.38 37.67Q4.05 36.98 4.47 35.71L16.92 0H22.05L34.32 35.95Q34.8 37.28 35.41 37.98Q36.01 38.67 37.28 39.15L38.01 39.4V40H22.66V39.4L23.56 39.09Q24.83 38.61 25.11 37.73Q25.38 36.86 25.02 35.65L22.18 26.95H8.76L5.86 35.47Q5.44 36.8 5.59 37.58Q5.74 38.37 7.01 38.85L8.34 39.4V40ZM9.18 25.74H21.81L15.71 6.95Z"/><path fill="currentColor" d="M39.52 40V39.4L40.6 38.97Q41.81 38.49 42.27 37.76Q42.72 37.04 42.72 35.83V4.29Q42.72 3.02 42.27 2.3Q41.81 1.57 40.6 1.15L39.52 0.73V0.12H56.86Q64.23 0.12 67.49 2.81Q70.76 5.5 70.76 9.61Q70.76 12.69 68.37 15.2Q65.98 17.7 60.18 18.73Q66.83 19.46 69.91 22.21Q72.99 24.95 72.99 28.88Q72.99 30.82 72.15 32.78Q71.3 34.74 69.27 36.37Q67.25 38.01 63.75 39Q60.24 40 54.86 40ZM51.66 18.67H54.26Q58.31 18.67 60.09 16.8Q61.87 14.92 61.87 10.27Q61.87 5.44 60.24 3.38Q58.61 1.33 54.92 1.33H51.66ZM51.66 38.79H54.68Q59.21 38.79 61.42 36.37Q63.63 33.96 63.63 28.82Q63.63 23.99 61.51 21.93Q59.4 19.88 54.56 19.88H51.66Z"/><path fill="#E8A030" d="M74.32 40V39.4L75.35 39.09Q76.62 38.67 77.34 37.98Q78.07 37.28 78.79 36.19L88.1 21.81L77.52 3.81Q76.92 2.78 76.5 2.21Q76.07 1.63 74.92 1.15L73.96 0.73V0.12H90.15V0.73L88.76 1.15Q87.49 1.57 87.37 2.48Q87.25 3.38 87.98 4.65L94.2 15.23L100.85 4.71Q101.63 3.44 101.78 2.42Q101.93 1.39 100.54 1.03L99.34 0.73V0.12H107.73V0.73L106.16 1.21Q105.02 1.51 104.38 2.21Q103.75 2.9 103.08 3.93L94.98 16.56L106.47 36.19Q107.13 37.28 107.73 37.85Q108.34 38.43 109.43 38.91L110.57 39.4V40H93.66V39.4L95.05 39.03Q96.5 38.67 96.68 37.7Q96.86 36.74 96.07 35.47L88.88 23.2L80.97 35.71Q80.18 36.92 80.33 37.89Q80.48 38.85 81.63 39.15L82.48 39.4V40Z"/></svg><span class="abx__name">Agile Brax</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#resultado">Result</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#servicos">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Three fronts</p>
+              <a href="#ia">Applied AI projects<span>Forecasts and alerts for operations</span></a>
+              <a href="#sequenciamento">Planning and scheduling<span>Scheduling by line and machine</span></a>
+              <a href="#paineis">Management dashboards<span>Plan, actual, cost and margin</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">Our products</p>
+              <a href="#solucoes" data-tab="tab-aps">APS<span>Advanced production scheduling</span></a>
+              <a href="#solucoes" data-tab="tab-trimvia">Trimvia<span>Management cockpit</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#solucoes">Products</a></div>
+      <div class="nav__item"><a class="nav__link" href="#metodo">Method</a></div>
+    </nav>
+    <div class="nav__actions nav__tools">
+      <div class="lang" role="group" aria-label="Language"><a href=".././" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../en/" hreflang="en" lang="en" aria-current="true">EN</a><a href="../es/" hreflang="es" lang="es">ES</a></div>
+      <button class="theme-btn" type="button" aria-pressed="false" aria-label="Switch between light and dark"><svg class="i-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z"/></svg><svg class="i-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.1M10 16.1v2.1M1.8 10h2.1M16.1 10h2.1M4.2 4.2l1.5 1.5M14.3 14.3l1.5 1.5M4.2 15.8l1.5-1.5M14.3 5.7l1.5-1.5"/></svg></button>
+      <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Book%20a%20call">Book a call</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">AI and production planning for manufacturers.</h1>
+        <p class="hero__lead">We design and deliver AI projects, advanced production scheduling and management dashboards. We also build our own products in these fields.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Book%20a%20call">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#servicos">See the services</a>
+        </div>
+        <p class="hero__proof">APS and Trimvia: 2 products of our own in development.</p>
+      </div>
+      <div class="hero__art span-6 start-7" role="img" aria-label="The week's production schedule: five lines from Monday to Friday with numbered work orders; order 1047, on line 3, is in gold because its due date is at risk, and a card shows it rescheduled and delivered on time.">
+        <div class="ly-piece ly-piece--main sched ui" aria-hidden="true">
+          <div class="sched__bar"><span class="sched__dots"><i></i><i></i><i></i></span><span>Schedule <b>· Week 47</b></span></div>
+          <div class="sched__body">
+            <div class="sched__grid">
+              <span></span>
+              <span class="sched__day" style="grid-column: 2 / span 2">Mon</span>
+              <span class="sched__day" style="grid-column: 4 / span 2">Tue</span>
+              <span class="sched__day" style="grid-column: 6 / span 2">Wed</span>
+              <span class="sched__day" style="grid-column: 8 / span 2">Thu</span>
+              <span class="sched__day" style="grid-column: 10 / span 2">Fri</span>
+
+              <span class="sched__line" style="grid-row: 2">L1</span>
+              <span class="op op--k" style="grid-row: 2; grid-column: 2 / span 3"><span class="op__p">WO&nbsp;</span>1041</span>
+              <span class="op" style="grid-row: 2; grid-column: 5 / span 3"><span class="op__p">WO&nbsp;</span>1044</span>
+              <span class="op op--k" style="grid-row: 2; grid-column: 8 / span 3"><span class="op__p">WO&nbsp;</span>1056</span>
+
+              <span class="sched__line" style="grid-row: 3">L2</span>
+              <span class="op" style="grid-row: 3; grid-column: 2 / span 2"><span class="op__p">WO&nbsp;</span>1042</span>
+              <span class="op op--k" style="grid-row: 3; grid-column: 4 / span 4"><span class="op__p">WO&nbsp;</span>1049</span>
+              <span class="op" style="grid-row: 3; grid-column: 8 / span 2"><span class="op__p">WO&nbsp;</span>1052</span>
+
+              <span class="sched__line" style="grid-row: 4">L3</span>
+              <span class="op" style="grid-row: 4; grid-column: 2 / span 2"><span class="op__p">WO&nbsp;</span>1043</span>
+              <span class="op op--k" style="grid-row: 4; grid-column: 4 / span 3"><span class="op__p">WO&nbsp;</span>1048</span>
+              <span class="op op--risk" style="grid-row: 4; grid-column: 7 / span 4"><span class="op__p">WO&nbsp;</span>1047<span class="op__p op__x"> · due date at risk</span></span>
+
+              <span class="sched__line" style="grid-row: 5">L4</span>
+              <span class="op op--k" style="grid-row: 5; grid-column: 3 / span 3"><span class="op__p">WO&nbsp;</span>1045</span>
+              <span class="op" style="grid-row: 5; grid-column: 6 / span 3"><span class="op__p">WO&nbsp;</span>1050</span>
+
+              <span class="sched__line r5" style="grid-row: 6">L5</span>
+              <span class="op r5" style="grid-row: 6; grid-column: 2 / span 3"><span class="op__p">WO&nbsp;</span>1046</span>
+              <span class="op op--k r5" style="grid-row: 6; grid-column: 5 / span 3"><span class="op__p">WO&nbsp;</span>1053</span>
+              <span class="op r5" style="grid-row: 6; grid-column: 8 / span 3"><span class="op__p">WO&nbsp;</span>1054</span>
+            </div>
+          </div>
+        </div>
+        <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
+          <div class="note__row"><h5>Rescheduling · Line 3</h5><span class="note__chip" data-step data-step-at="4">On time</span></div>
+          <div class="note__line" data-step><i class="warn">!</i><span><b>WO 1047</b> due date at risk</span></div>
+          <div class="note__line" data-step><i>✓</i><span>Sequence rebuilt on <b>line 3</b></span></div>
+          <div class="note__line" data-step><i>✓</i><span>Delivery kept for <b>Thursday</b></span></div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="resultado" data-moment="letters-assemble" data-moment-opts='{"spread": 0.4}' aria-labelledby="resultado-h">
+    <div class="wrap">
+      <h2 class="mo-la__type" id="resultado-h">From floor to profit.</h2>
+      <p class="mo-la__sub">From the factory schedule to the month's result: one line of reasoning ties the work order to cost, margin and profit.</p>
+      <ul class="pillars" aria-label="The three fronts">
+        <li><a href="#sequenciamento">Planning</a></li>
+        <li><a href="#ia">Applied AI</a></li>
+        <li><a href="#paineis">Management</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="servicos" style="--hm: 2" aria-labelledby="servicos-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="servicos-h">Three fronts of work for operations.</h2>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-4" id="ia">
+          <h3>Applied AI projects</h3>
+          <p>Models that forecast delays, demand and setups from your operation's own data.</p>
+          <div class="panel">
+            <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:380px;--ax:32px;--ay:calc(100% - 236px);--ay-sm:calc(100% - 236px)" data-ui-loop>
+              <div class="ui ui-notify" data-ui="notify">
+                <ul class="ui-notify__list" data-notify-list>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M8 3v6M8 11.5v1"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Delay forecast<time>now</time></span><span class="ui-note__body">WO 1047, line 3, due Thursday</span></span><span class="ui-btn ui-btn--sm ui-note__btn">View</span></li>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M3 11l3.5-3.5 2.5 2.5L13 6"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Demand above plan<time>1 h</time></span><span class="ui-note__body">Family B, next few weeks</span></span></li>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Long setup ahead<time>3 h</time></span><span class="ui-note__body">Line 2, family changeover</span></span></li>
+                </ul>
+              </div>
+            </div></div>
+          </div>
+        </article>
+        <article class="card card--row card--open span-4" id="sequenciamento">
+          <h3>Planning and scheduling</h3>
+          <p>Scheduling by line and by machine that respects capacity, setup and due dates.</p>
+          <div class="panel">
+            <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:32px;--ay:40px;--ay-sm:24px" data-ui-loop>
+              <div class="ui ui-panel ui-checks" data-ui="checklist">
+                <div class="ui-checks__head">
+                  <div class="ui-title">Proposed sequence · Line 2</div>
+                  <span class="ui-spacer"></span>
+                  <div class="ui-meta" data-checks-count>2 of 5</div>
+                </div>
+                <div class="ui-checks__bar"><i data-checks-bar style="--k:0.4"></i></div>
+                <ul class="ui-checks__list">
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">WO 1052 · family A</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">WO 1049 · family A</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">WO 1055 · family C</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">WO 1051 · family B</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Publish to the shop floor</span></li>
+                </ul>
+              </div>
+            </div></div>
+          </div>
+        </article>
+        <article class="card card--row card--open span-4" id="paineis">
+          <h3>Management dashboards</h3>
+          <p>Plan and actual, cost and margin in one place, built on the systems you already run.</p>
+          <div class="panel">
+            <div class="dg" data-diagram='{"layout": "fanin", "alt": "Data from the ERP, spreadsheets, the shop floor and costs flows into one data model and one management dashboard.", "sources": [{"label": "ERP", "icon": "ui:database", "sub": "Orders"}, {"label": "Spreadsheets", "icon": "ui:sheet", "sub": "Plan"}, {"label": "Shop floor", "icon": "ui:factory", "sub": "Reports"}, {"label": "Costs", "icon": "ui:receipt", "sub": "Accounting"}], "target": {"label": "Data model", "icon": "ui:layers"}, "then": {"label": "Dashboard", "icon": "ui:gauge", "meta": "daily"}}'></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc" id="aps" data-big-scene="parts-lock-into-the-whole" data-big-scene-opts='{"hold":1}' style="--h: 1" aria-labelledby="pl-h">
+    <div class="sc__stage">
+      <p class="pl__word" aria-hidden="true">1047</p>
+      <div class="pl__ui" data-ui role="img" aria-label="The APS screen: the week's schedule with work order 1047 at risk on line 3, moved earlier and published on time.">
+        <div class="pl__panel pl__bar"><span class="pl__dots"><i></i><i></i><i></i></span><span>APS · <b>Schedule</b></span><span class="pl__sp"></span><span class="pl__btn">Schedule</span><span class="pl__btn pl__btn--go" data-layer="4">Publish</span></div>
+        <div class="pl__panel pl__side"><span class="is-on">Planning</span><span>Shop floor</span><span>Indicators</span><small>Data</small><span>Orders</span><span>Resources</span></div>
+        <div class="pl__panel pl__main">
+          <p class="pl__title">WO <span class="pl__title-word">1047</span> · line 3</p>
+          <div class="pl__days"><span></span><span style="grid-column: 2 / span 2">Mon</span><span style="grid-column: 4 / span 2">Tue</span><span style="grid-column: 6 / span 2">Wed</span><span style="grid-column: 8 / span 2">Thu</span><span style="grid-column: 10 / span 2">Fri</span></div>
+          <div class="pl__gantt">
+            <span class="ln r1">L1</span><span class="b b--k r1 c2 w3" data-layer="1">1041</span><span class="b r1 c5 w3" data-layer="1">1044</span><span class="b b--k r1 c8 w3" data-layer="1">1056</span>
+            <span class="ln r2">L2</span><span class="b r2 c2 w2" data-layer="1">1042</span><span class="b b--k r2 c4 w4" data-layer="1">1049</span><span class="b r2 c8 w2" data-layer="1">1052</span>
+            <span class="ln r3">L3</span><span class="b r3 c2 w2" data-layer="1">1043</span><span class="b b--ghost r3 c7 w4" data-layer="2">1047<span class="pl__x"> · due date at risk</span></span><span class="b b--ok r3 c4 w3" data-layer="3">1047<span class="pl__x"> · on time</span></span>
+            <span class="ln r4">L4</span><span class="b b--k r4 c3 w3" data-layer="1">1045</span><span class="b r4 c6 w3" data-layer="1">1050</span><span class="b r4 c9 w2" data-layer="3">1048</span>
+            <span class="ln r5">L5</span><span class="b r5 c2 w3" data-layer="1">1046</span><span class="b b--k r5 c5 w3" data-layer="1">1053</span><span class="b r5 c8 w3" data-layer="1">1054</span>
+          </div>
+          <p class="pl__note" data-layer="3">Suggestion: bring WO 1047 forward to Tuesday and move WO 1048 to line 4.</p>
+        </div>
+        <div class="pl__panel pl__insp">
+          <h4>WO 1047</h4>
+          <div class="pl__row"><span>Item</span><b>Steel bracket</b></div>
+          <div class="pl__row"><span>Quantity</span><b>2.500</b></div>
+          <div class="pl__row"><span>Due</span><b>Thursday</b></div>
+          <div class="pl__row" data-layer="2"><span>Before</span><span class="pl__chip pl__chip--risk">At risk</span></div>
+          <div class="pl__row" data-layer="4"><span>Now</span><span class="pl__chip">on time</span></div>
+        </div>
+      </div>
+      <div class="pl__spec">
+        <h2 id="pl-h">The week rebuilds itself.</h2>
+        <dl>
+          <div><dt>Capacity</dt><dd>Finite, per resource</dd></div>
+          <div><dt>Setup</dt><dd>Between families</dd></div>
+          <div><dt>Due date</dt><dd>Per order</dd></div>
+          <div><dt>Publishing</dt><dd>Shop floor and ERP</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2m" id="solucoes" aria-labelledby="solucoes-h">
+    <div class="wrap">
+        <div class="span-5 sol-text">
+          <div class="section-head">
+            <h2 id="solucoes-h">Products born from the same work.</h2>
+            <p>Two tools of our own, developed from the problems that come up in our consulting projects.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Products">
+            <button class="tab" type="button" role="tab" id="tab-aps" aria-selected="true" aria-controls="panel-aps screen-aps">Schedule production</button>
+            <button class="tab" type="button" role="tab" id="tab-trimvia" aria-selected="false" aria-controls="panel-trimvia screen-trimvia" tabindex="-1">Track the business</button>
+          </div>
+          <div role="tabpanel" id="panel-aps" aria-labelledby="tab-aps" style="margin-top: var(--s-6)">
+            <span class="tag-dev">In development</span>
+            <h3>Advanced production scheduling (APS)</h3>
+            <p>Builds the order sequence for each line from capacity, setup between families and due dates. When an order slips, it reschedules the rest of the week.</p>
+          </div>
+          <div role="tabpanel" id="panel-trimvia" aria-labelledby="tab-trimvia" style="margin-top: var(--s-6)" hidden>
+            <span class="tag-dev">In development</span>
+            <h3>Trimvia, management cockpit</h3>
+            <p>Compares plan and actual, shows marginal cost and profit per product and uses operations research to point to the best mix.</p>
+          </div>
+        </div>
+        <div class="frame frame--split frame--lit span-6 start-7">
+          <div class="stage stage--fade-br">
+            <div class="at-corner to-edge shot-wrap" id="screen-aps">
+              <img class="ui shot" src="../assets/img/product-aps-720.jpg" srcset="../assets/img/product-aps-720.jpg 720w, ../assets/img/product-aps-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="625" alt="The APS screen with a Monday Gantt chart: the sample factory's resources and numbered work orders, blue when on time and red when late; sample data." loading="lazy" decoding="async" data-source="client" data-subject="APS">
+            </div>
+            <div class="at-corner to-edge shot-wrap" id="screen-trimvia" hidden>
+              <img class="ui shot" src="../assets/img/product-trimvia-720.jpg" srcset="../assets/img/product-trimvia-720.jpg 720w, ../assets/img/product-trimvia-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="719" alt="The Trimvia cockpit with the month's instruments: contribution margin, cash cycle, net debt, break-even point and working capital; sample company with sample data." loading="lazy" decoding="async" data-source="client" data-subject="Trimvia">
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section g2m" id="metodo" aria-labelledby="metodo-h">
+    <div class="wrap">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="metodo-h">A method in four steps.</h2>
+            <p>The solution is tested on the factory's own data before it becomes part of the planning routine.</p>
+          </div>
+          <ol class="steps">
+            <li><h3>1 · Diagnosis</h3><p>We learn how scheduling is done today, what data exists and where the hardest decision sits.</p></li>
+            <li><h3>2 · Prototype</h3><p>We test the solution on real factory data, on one line or one product family.</p></li>
+            <li><h3>3 · Roll-out</h3><p>We bring the solution into the planning routine, together with the team that will use it every day.</p></li>
+            <li><h3>4 · Follow-up</h3><p>We measure use and results, adjust what is needed and hand the knowledge to the team.</p></li>
+          </ol>
+        </div>
+        <div class="frame frame--split frame--lit span-6 start-7" role="img" aria-label="A project panel with the four steps of the method: diagnosis and prototype done, roll-out and follow-up next.">
+          <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:400px;--ax:max(24px, 50% - 200px);--ay:56px;--ay-sm:24px" data-ui-loop>
+            <div class="ui ui-panel ui-checks" data-ui="checklist" aria-hidden="true">
+              <div class="ui-checks__head">
+                <div class="ui-title">Project · pilot line</div>
+                <span class="ui-spacer"></span>
+                <div class="ui-meta" data-checks-count>2 of 5</div>
+              </div>
+              <div class="ui-checks__bar"><i data-checks-bar style="--k:0.4"></i></div>
+              <ul class="ui-checks__list">
+                <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Scheduling diagnosis</span></li>
+                <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Prototype on real data</span></li>
+                <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Roll-out into the routine</span></li>
+                <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Follow-up on use</span></li>
+                <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Knowledge handed to the team</span></li>
+              </ul>
+            </div>
+          </div></div>
+        </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Which operations decision is hardest today?</h2>
+        <p>Tell us the problem by email and we will set up a call.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:contato@agilebrax.example?subject=Book%20a%20call">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top" aria-label="Agile Brax"><svg class="abx" viewBox="0 0 110.57 40" aria-hidden="true"><path fill="currentColor" d="M0 40V39.4L1.51 38.85Q2.72 38.37 3.38 37.67Q4.05 36.98 4.47 35.71L16.92 0H22.05L34.32 35.95Q34.8 37.28 35.41 37.98Q36.01 38.67 37.28 39.15L38.01 39.4V40H22.66V39.4L23.56 39.09Q24.83 38.61 25.11 37.73Q25.38 36.86 25.02 35.65L22.18 26.95H8.76L5.86 35.47Q5.44 36.8 5.59 37.58Q5.74 38.37 7.01 38.85L8.34 39.4V40ZM9.18 25.74H21.81L15.71 6.95Z"/><path fill="currentColor" d="M39.52 40V39.4L40.6 38.97Q41.81 38.49 42.27 37.76Q42.72 37.04 42.72 35.83V4.29Q42.72 3.02 42.27 2.3Q41.81 1.57 40.6 1.15L39.52 0.73V0.12H56.86Q64.23 0.12 67.49 2.81Q70.76 5.5 70.76 9.61Q70.76 12.69 68.37 15.2Q65.98 17.7 60.18 18.73Q66.83 19.46 69.91 22.21Q72.99 24.95 72.99 28.88Q72.99 30.82 72.15 32.78Q71.3 34.74 69.27 36.37Q67.25 38.01 63.75 39Q60.24 40 54.86 40ZM51.66 18.67H54.26Q58.31 18.67 60.09 16.8Q61.87 14.92 61.87 10.27Q61.87 5.44 60.24 3.38Q58.61 1.33 54.92 1.33H51.66ZM51.66 38.79H54.68Q59.21 38.79 61.42 36.37Q63.63 33.96 63.63 28.82Q63.63 23.99 61.51 21.93Q59.4 19.88 54.56 19.88H51.66Z"/><path fill="#E8A030" d="M74.32 40V39.4L75.35 39.09Q76.62 38.67 77.34 37.98Q78.07 37.28 78.79 36.19L88.1 21.81L77.52 3.81Q76.92 2.78 76.5 2.21Q76.07 1.63 74.92 1.15L73.96 0.73V0.12H90.15V0.73L88.76 1.15Q87.49 1.57 87.37 2.48Q87.25 3.38 87.98 4.65L94.2 15.23L100.85 4.71Q101.63 3.44 101.78 2.42Q101.93 1.39 100.54 1.03L99.34 0.73V0.12H107.73V0.73L106.16 1.21Q105.02 1.51 104.38 2.21Q103.75 2.9 103.08 3.93L94.98 16.56L106.47 36.19Q107.13 37.28 107.73 37.85Q108.34 38.43 109.43 38.91L110.57 39.4V40H93.66V39.4L95.05 39.03Q96.5 38.67 96.68 37.7Q96.86 36.74 96.07 35.47L88.88 23.2L80.97 35.71Q80.18 36.92 80.33 37.89Q80.48 38.85 81.63 39.15L82.48 39.4V40Z"/></svg><span class="abx__name">Agile Brax</span></a>
+          <p class="footer__lede">Planning, AI and management for manufacturers: from the factory schedule to the month's result.</p>
+        </div>
+        <div class="span-3 footer__col"><h3>Services</h3><ul><li><a href="#ia">Applied AI</a></li><li><a href="#sequenciamento">Scheduling</a></li><li><a href="#paineis">Dashboards</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Agile Brax</h3><ul><li><a href="#solucoes">Products</a></li><li><a href="#metodo">Method</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Agile Brax</span>
+        <div class="lang" role="group" aria-label="Language"><a href=".././" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../en/" hreflang="en" lang="en" aria-current="true">EN</a><a href="../es/" hreflang="es" lang="es">ES</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Book%20a%20call">Book a call</a>
+</nav>
+
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
+<script type="module" src="../assets/diagrams/mount.js"></script>
+<script type="module" src="../assets/scenes/scenes.js"></script>
+<script type="module" src="../assets/site.js"></script>
+</body>
+</html>

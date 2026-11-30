@@ -92,6 +92,7 @@
               <p class="t-label">Our products</p>
               <a href="#solucoes" data-tab="tab-aps">APS<span>Advanced production scheduling</span></a>
               <a href="#solucoes" data-tab="tab-trimvia">Trimvia<span>Management cockpit</span></a>
+              <a href="#solucoes" data-tab="tab-sextante">Sextante<span>Demand forecasting</span></a>
             </div>
           </div>
         </div>
@@ -120,7 +121,7 @@
           <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Book%20a%20call">Book a call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#servicos">See the services</a>
         </div>
-        <p class="hero__proof">APS and Trimvia: 2 products of our own in development.</p>
+        <p class="hero__proof">APS X, Trimvia and Sextante: 3 products of our own in development.</p>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="The week's production schedule: five lines from Monday to Friday with numbered work orders; order 1047, on line 3, is in gold because its due date is at risk, and a card shows it rescheduled and delivered on time.">
         <div class="ly-piece ly-piece--main sched ui" aria-hidden="true">
@@ -281,11 +282,12 @@
         <div class="span-5 sol-text">
           <div class="section-head">
             <h2 id="solucoes-h">Products born from the same work.</h2>
-            <p>Two tools of our own, developed from the problems that come up in our consulting projects.</p>
+            <p>Three tools of our own, built from the problems that come up in consulting projects. They work alone or in sequence: forecast, schedule, follow up.</p>
           </div>
           <div class="tabs" role="tablist" aria-label="Products">
             <button class="tab" type="button" role="tab" id="tab-aps" aria-selected="true" aria-controls="panel-aps screen-aps">Schedule production</button>
             <button class="tab" type="button" role="tab" id="tab-trimvia" aria-selected="false" aria-controls="panel-trimvia screen-trimvia" tabindex="-1">Track the business</button>
+            <button class="tab" type="button" role="tab" id="tab-sextante" aria-selected="false" aria-controls="panel-sextante screen-sextante" tabindex="-1">Forecast demand</button>
           </div>
           <div role="tabpanel" id="panel-aps" aria-labelledby="tab-aps" style="margin-top: var(--s-6)">
             <span class="tag-dev">In development</span>
@@ -297,14 +299,22 @@
             <h3>Trimvia, management cockpit</h3>
             <p>Compares plan and actual, shows marginal cost and profit per product and uses operations research to point to the best mix.</p>
           </div>
+          <div role="tabpanel" id="panel-sextante" aria-labelledby="tab-sextante" style="margin-top: var(--s-6)" hidden>
+            <span class="tag-dev">In development</span>
+            <h3>Sextante, demand forecasting</h3>
+            <p>Reads the sales history, tests several methods on the months already past and keeps the one that erred least for each product. Delivers the forecast with an uncertainty band, ready to become orders in APS and budget in Trimvia.</p>
+          </div>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7">
           <div class="stage stage--fade-br">
             <div class="at-corner to-edge shot-wrap" id="screen-aps">
-              <img class="ui shot" src="../assets/img/product-aps-720.jpg" srcset="../assets/img/product-aps-720.jpg 720w, ../assets/img/product-aps-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="625" alt="The APS screen with a Monday Gantt chart: the sample factory's resources and numbered work orders, blue when on time and red when late; sample data." loading="lazy" decoding="async" data-source="client" data-subject="APS">
+              <img class="ui shot" src="../assets/img/product-aps-720.jpg" srcset="../assets/img/product-aps-720.jpg 720w, ../assets/img/product-aps-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="625" alt="APS X screen with the sample factory's Gantt chart: resources and numbered production orders, green when on time and red when late; fictitious data." loading="lazy" decoding="async" data-source="client" data-subject="APS">
             </div>
             <div class="at-corner to-edge shot-wrap" id="screen-trimvia" hidden>
-              <img class="ui shot" src="../assets/img/product-trimvia-720.jpg" srcset="../assets/img/product-trimvia-720.jpg 720w, ../assets/img/product-trimvia-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="719" alt="The Trimvia cockpit with the month's instruments: contribution margin, cash cycle, net debt, break-even point and working capital; sample company with sample data." loading="lazy" decoding="async" data-source="client" data-subject="Trimvia">
+              <img class="ui shot" src="../assets/img/product-trimvia-720.jpg" srcset="../assets/img/product-trimvia-720.jpg 720w, ../assets/img/product-trimvia-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="719" alt="Trimvia cockpit screen for a sample company: the month's most critical point, how much revenue must rise and what to do first; fictitious data." loading="lazy" decoding="async" data-source="client" data-subject="Trimvia">
+            </div>
+            <div class="at-corner to-edge shot-wrap" id="screen-sextante" hidden>
+              <img class="ui shot" src="../assets/img/product-sextante-720.jpg" srcset="../assets/img/product-sextante-720.jpg 720w, ../assets/img/product-sextante-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="702" alt="Sextante screen with a product's monthly sales in blue and the forecast in gold, with the 80% band over the next six months; fictitious data." loading="lazy" decoding="async" data-source="client" data-subject="Sextante">
             </div>
           </div>
         </div>

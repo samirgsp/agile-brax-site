@@ -34,3 +34,4 @@ document.querySelectorAll('.nav__menu a').forEach(a => a.addEventListener('click
 const openTab = id => { const t = document.getElementById(id); if (t && t.getAttribute('aria-selected') !== 'true') t.click(); };
 document.querySelectorAll('a[data-tab]').forEach(a => a.addEventListener('click', () => openTab(a.dataset.tab)));
 if (location.hash === '#trimvia') openTab('tab-trimvia');
+if (location.hash === '#sextante') openTab('tab-sextante');

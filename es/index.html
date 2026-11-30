@@ -92,6 +92,7 @@
               <p class="t-label">Productos propios</p>
               <a href="#solucoes" data-tab="tab-aps">APS<span>Secuenciación avanzada de la producción</span></a>
               <a href="#solucoes" data-tab="tab-trimvia">Trimvia<span>Cockpit de gestión</span></a>
+              <a href="#solucoes" data-tab="tab-sextante">Sextante<span>Previsión de demanda</span></a>
             </div>
           </div>
         </div>
@@ -120,7 +121,7 @@
           <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Agendar%20una%20conversaci%C3%B3n">Agendar una conversación<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#servicos">Ver los servicios</a>
         </div>
-        <p class="hero__proof">APS y Trimvia: 2 productos propios en desarrollo.</p>
+        <p class="hero__proof">APS X, Trimvia y Sextante: 3 productos propios en desarrollo.</p>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="Programación de la semana: cinco líneas de producción de lunes a viernes con órdenes numeradas; la OP 1047, en la línea 3, está en dorado porque su plazo está en riesgo, y una tarjeta muestra la orden reprogramada y la entrega mantenida.">
         <div class="ly-piece ly-piece--main sched ui" aria-hidden="true">
@@ -281,11 +282,12 @@
         <div class="span-5 sol-text">
           <div class="section-head">
             <h2 id="solucoes-h">Productos que nacen del mismo trabajo.</h2>
-            <p>Dos herramientas propias, desarrolladas a partir de los problemas que aparecen en los proyectos de consultoría.</p>
+            <p>Tres herramientas propias, desarrolladas a partir de los problemas que aparecen en los proyectos de consultoría. Funcionan solas o en secuencia: prever, programar, acompañar.</p>
           </div>
           <div class="tabs" role="tablist" aria-label="Productos">
             <button class="tab" type="button" role="tab" id="tab-aps" aria-selected="true" aria-controls="panel-aps screen-aps">Secuenciar la producción</button>
             <button class="tab" type="button" role="tab" id="tab-trimvia" aria-selected="false" aria-controls="panel-trimvia screen-trimvia" tabindex="-1">Seguir la gestión</button>
+            <button class="tab" type="button" role="tab" id="tab-sextante" aria-selected="false" aria-controls="panel-sextante screen-sextante" tabindex="-1">Prever la demanda</button>
           </div>
           <div role="tabpanel" id="panel-aps" aria-labelledby="tab-aps" style="margin-top: var(--s-6)">
             <span class="tag-dev">En desarrollo</span>
@@ -297,14 +299,22 @@
             <h3>Trimvia, cockpit de gestión</h3>
             <p>Compara previsto y real, muestra costo y utilidad marginal por producto y usa investigación de operaciones para indicar la mejor mezcla.</p>
           </div>
+          <div role="tabpanel" id="panel-sextante" aria-labelledby="tab-sextante" style="margin-top: var(--s-6)" hidden>
+            <span class="tag-dev">En desarrollo</span>
+            <h3>Sextante, previsión de demanda</h3>
+            <p>Lee el historial de ventas, prueba varios métodos en los meses que ya pasaron y se queda con el que menos se equivocó en cada producto. Entrega la previsión con una franja de incertidumbre, lista para convertirse en órdenes en APS y presupuesto en Trimvia.</p>
+          </div>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7">
           <div class="stage stage--fade-br">
             <div class="at-corner to-edge shot-wrap" id="screen-aps">
-              <img class="ui shot" src="../assets/img/product-aps-720.jpg" srcset="../assets/img/product-aps-720.jpg 720w, ../assets/img/product-aps-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="625" alt="Pantalla del APS con el diagrama de Gantt de un lunes: recursos de la fábrica de ejemplo y órdenes numeradas, en azul a tiempo y en rojo atrasadas; datos ficticios." loading="lazy" decoding="async" data-source="client" data-subject="APS">
+              <img class="ui shot" src="../assets/img/product-aps-720.jpg" srcset="../assets/img/product-aps-720.jpg 720w, ../assets/img/product-aps-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="625" alt="Pantalla de APS X con el diagrama de Gantt de la fábrica de ejemplo: recursos y órdenes de producción numeradas, en verde cuando están a tiempo y en rojo cuando se atrasan; datos ficticios." loading="lazy" decoding="async" data-source="client" data-subject="APS">
             </div>
             <div class="at-corner to-edge shot-wrap" id="screen-trimvia" hidden>
-              <img class="ui shot" src="../assets/img/product-trimvia-720.jpg" srcset="../assets/img/product-trimvia-720.jpg 720w, ../assets/img/product-trimvia-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="719" alt="Cockpit de Trimvia con los instrumentos del mes: margen de contribución, ciclo financiero, deuda neta, punto de equilibrio y capital de trabajo; empresa de ejemplo con datos ficticios." loading="lazy" decoding="async" data-source="client" data-subject="Trimvia">
+              <img class="ui shot" src="../assets/img/product-trimvia-720.jpg" srcset="../assets/img/product-trimvia-720.jpg 720w, ../assets/img/product-trimvia-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="719" alt="Pantalla del cockpit Trimvia de una empresa de ejemplo: el punto más crítico del mes, cuánto debe subir el ingreso y qué hacer primero; datos ficticios." loading="lazy" decoding="async" data-source="client" data-subject="Trimvia">
+            </div>
+            <div class="at-corner to-edge shot-wrap" id="screen-sextante" hidden>
+              <img class="ui shot" src="../assets/img/product-sextante-720.jpg" srcset="../assets/img/product-sextante-720.jpg 720w, ../assets/img/product-sextante-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="702" alt="Pantalla de Sextante con las ventas mensuales de un producto en azul y la previsión en dorado, con la franja del 80% en los seis meses siguientes; datos ficticios." loading="lazy" decoding="async" data-source="client" data-subject="Sextante">
             </div>
           </div>
         </div>

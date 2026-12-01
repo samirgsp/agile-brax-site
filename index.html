@@ -93,6 +93,7 @@
               <a href="#solucoes" data-tab="tab-aps">APS<span>Sequenciamento avançado da produção</span></a>
               <a href="#solucoes" data-tab="tab-trimvia">Trimvia<span>Cockpit de gestão</span></a>
               <a href="#solucoes" data-tab="tab-sextante">Sextante<span>Previsão de demanda</span></a>
+              <a href="#solucoes" data-tab="tab-maitre">Maître X<span>Fila e salão ao vivo</span></a>
             </div>
           </div>
         </div>
@@ -121,7 +122,7 @@
           <a class="btn btn--primary" href="mailto:contato@agilebrax.example?subject=Agendar%20uma%20conversa">Agendar uma conversa<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#servicos">Ver os serviços</a>
         </div>
-        <p class="hero__proof">APS X, Trimvia e Sextante: 3 produtos próprios em desenvolvimento.</p>
+        <p class="hero__proof">4 produtos próprios em desenvolvimento, do APS X ao Maître X.</p>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="Quadro de programação da semana: cinco linhas de produção de segunda a sexta com ordens de produção numeradas; a OP 1047, na linha 3, está em dourado porque o prazo está em risco, e um cartão mostra a ordem reprogramada e a entrega mantida.">
         <div class="ly-piece ly-piece--main sched ui" aria-hidden="true">
@@ -282,12 +283,13 @@
         <div class="span-5 sol-text">
           <div class="section-head">
             <h2 id="solucoes-h">Produtos que nascem do mesmo trabalho.</h2>
-            <p>Três ferramentas próprias, desenvolvidas a partir dos problemas que aparecem nos projetos de consultoria. Funcionam sozinhas ou em sequência: prever, programar, acompanhar.</p>
+            <p>Quatro ferramentas próprias, nascidas dos projetos: três seguem a produção e o Maître X cuida do atendimento ao público.</p>
           </div>
           <div class="tabs" role="tablist" aria-label="Produtos">
             <button class="tab" type="button" role="tab" id="tab-aps" aria-selected="true" aria-controls="panel-aps screen-aps">Sequenciar a produção</button>
             <button class="tab" type="button" role="tab" id="tab-trimvia" aria-selected="false" aria-controls="panel-trimvia screen-trimvia" tabindex="-1">Acompanhar a gestão</button>
             <button class="tab" type="button" role="tab" id="tab-sextante" aria-selected="false" aria-controls="panel-sextante screen-sextante" tabindex="-1">Prever a demanda</button>
+            <button class="tab" type="button" role="tab" id="tab-maitre" aria-selected="false" aria-controls="panel-maitre screen-maitre" tabindex="-1">Atender o público</button>
           </div>
           <div role="tabpanel" id="panel-aps" aria-labelledby="tab-aps" style="margin-top: var(--s-6)">
             <span class="tag-dev">Em desenvolvimento</span>
@@ -304,6 +306,11 @@
             <h3>Sextante, previsão de demanda</h3>
             <p>Testa vários métodos nos meses que já passaram e fica com o que errou menos em cada produto. Sobre essa base entram as camadas que só a empresa conhece: licitações, previsão do cliente, promoções. Cada versão salva é medida depois contra a venda real, e a previsão vira ordens no APS e orçamento na Trimvia.</p>
           </div>
+          <div role="tabpanel" id="panel-maitre" aria-labelledby="tab-maitre" style="margin-top: var(--s-6)" hidden>
+            <span class="tag-dev">Em desenvolvimento</span>
+            <h3>Maître X, fila e salão ao vivo</h3>
+            <p>Para restaurantes, barbearias e clínicas: fila pelo QR, espera na porta e um mapa ao vivo que chama a mesa, cadeira ou sala que vagou e avisa a equipe.</p>
+          </div>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7">
           <div class="stage stage--fade-br">
@@ -315,6 +322,9 @@
             </div>
             <div class="at-corner to-edge shot-wrap" id="screen-sextante" hidden>
               <img class="ui shot" src="assets/img/product-sextante-720.jpg" srcset="assets/img/product-sextante-720.jpg 720w, assets/img/product-sextante-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="702" alt="Tela do Sextante com as vendas mensais de um produto em azul e a previsão em dourado, com a faixa de 80% nos seis meses seguintes; dados fictícios." loading="lazy" decoding="async" data-source="client" data-subject="Sextante">
+            </div>
+            <div class="at-corner to-edge shot-wrap" id="screen-maitre" hidden>
+              <img class="ui shot" src="assets/img/product-maitre-720.jpg" srcset="assets/img/product-maitre-720.jpg 720w, assets/img/product-maitre-1440.jpg 1440w" sizes="(max-width: 639px) 900px, 760px" width="1440" height="640" alt="Tela do Maître X num restaurante fictício: o mapa de 13 mesas por estado, a mesa 5 ocupada há 5 minutos sem atendimento, a fila com duas pessoas chamadas e os alertas; dados fictícios." loading="lazy" decoding="async" data-source="client" data-subject="Maître X">
             </div>
           </div>
         </div>

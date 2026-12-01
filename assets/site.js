@@ -35,3 +35,4 @@ const openTab = id => { const t = document.getElementById(id); if (t && t.getAtt
 document.querySelectorAll('a[data-tab]').forEach(a => a.addEventListener('click', () => openTab(a.dataset.tab)));
 if (location.hash === '#trimvia') openTab('tab-trimvia');
 if (location.hash === '#sextante') openTab('tab-sextante');
+if (location.hash === '#maitre-x') openTab('tab-maitre');

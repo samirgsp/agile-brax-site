@@ -32,7 +32,8 @@
   .hero__proof { font-size: var(--t-small); color: var(--muted); }
   @media (max-width: 639px) { .sched__grid { grid-template-columns: 36px repeat(10, minmax(0, 1fr)); grid-auto-rows: 32px; row-gap: 6px; } .op { height: 24px; font-size: 11px; padding: 0 6px; } }
 
-  @media (max-width: 1279px) { .op__x { display: none; } }
+  /* the second half of the order's label needs the 190px chip of the 1440 stage: under it the label is cut (M6-07) */
+  @media (max-width: 1439px) { .op__x { display: none; } }
 
   /* serviços: three open cards on the lit ground, one fragment each, all three looping (the owner's ask) */
   #servicos .panel { --p-h: 300px; }
@@ -222,3 +223,19 @@
 
 /* a phone: the scene's two moved orders show their number only */
 @media (max-width: 767px) { .pl__x { display: none; } }
+
+  /* the notification that comes in waits until the previous card has cleared its position (M6-06) */
+  .ui-notify .ui-note { transition: transform 520ms var(--u-ease), opacity 200ms var(--u-ease) 260ms; }
+  .ui-notify .ui-note.is-leave { transition: transform 520ms var(--u-ease), opacity 360ms var(--u-ease); }
+
+  /* the closing button keeps its full size while the closing section grows (M6-07) */
+  .closing__cta.close--type > .btn--xl { flex-shrink: 0; }
+
+  /* wide desktop sections grow when their content needs more than one viewport (M6-07) */
+  @media (min-width: 1280px) {
+    main > :is(section, .section):not(.hero, .section--hero), footer.closing {
+      height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
+    }
+    :where(main > :is(section, .section):not(.hero, .section--hero), footer.closing) { display: flex; flex-direction: column; }
+    main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container), footer.closing > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
+  }

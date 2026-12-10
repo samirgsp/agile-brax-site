@@ -48,8 +48,8 @@
   @media (max-width: 639px) { #solucoes .shot-wrap { width: 640px; right: auto; } }
 
   /* método: the steps beside one project panel that ticks them off */
-  #metodo .steps { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-5); }
-  #metodo .steps p { margin: var(--s-1) 0 0; }
+  :is(#metodo, #integracao) .steps { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-5); }
+  :is(#metodo, #integracao) .steps p { margin: var(--s-1) 0 0; }
 
   /* the statement's three pillars: the descriptor, each a way into its card below */
   .pillars { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-3); }
@@ -58,8 +58,8 @@
   .pillars a:hover { border-color: var(--ink); }
 
   /* soluções: the text and the frame are the .wrap's two children, side by side from 640 */
-  @media (min-width: 640px) { #solucoes > .wrap, #metodo > .wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap, 24px); align-items: start; } }
-  @media (min-width: 640px) and (max-width: 1023px) { :is(#solucoes, #metodo) > .wrap > * { grid-column: 1 / -1; } :is(#solucoes, #metodo) > .wrap > .frame { margin-top: var(--s-7); } }
+  @media (min-width: 640px) { #solucoes > .wrap, #metodo > .wrap, #integracao > .wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap, 24px); align-items: start; } }
+  @media (min-width: 640px) and (max-width: 1023px) { :is(#solucoes, #metodo, #integracao) > .wrap > * { grid-column: 1 / -1; } :is(#solucoes, #metodo, #integracao) > .wrap > .frame { margin-top: var(--s-7); } }
 
   /* 1024 to 1279 (a small laptop, 768 tall): the long sections take two screens, the method stacks */
   @media (min-width: 1024px) and (max-width: 1279px) {
@@ -67,9 +67,9 @@
     .hero .btn-row > .btn--secondary { padding-inline-start: 0; }
     #solucoes .section-head p { display: none; }
     #solucoes [role="tabpanel"] { min-height: 0; }
-    #metodo { --h: 2; }
-    #metodo > .wrap > .span-5, #metodo > .wrap > .frame--split { grid-column: 1 / -1; }
-    #metodo .frame--split { --ratio: 40%; margin-top: var(--s-7); }
+    :is(#metodo, #integracao) { --h: 2; }
+    :is(#metodo, #integracao) > .wrap > .span-5, :is(#metodo, #integracao) > .wrap > .frame--split { grid-column: 1 / -1; }
+    :is(#metodo, #integracao) .frame--split { --ratio: 40%; margin-top: var(--s-7); }
   }
   /* the tablet held upright (640 to 1023): one word a line in the statement, two screens of services, lower frames */
   @media (min-width: 640px) and (max-width: 1023px) {
@@ -80,7 +80,7 @@
     .closing__links .grid > .span-6 { grid-column: 1 / -1; }
     .closing__links .grid > .footer__col { grid-column: span 6; }
     #solucoes .frame--split { --ratio: 44%; }
-    #metodo .frame--split { --ratio: 40%; }
+    :is(#metodo, #integracao) .frame--split { --ratio: 40%; }
   }
 
   /* one h3 size across the page: the card title's */
@@ -101,10 +101,31 @@
     .closing__cta .btn--xl.btn--wide { padding-inline: var(--s-5); }
     .footer__lede { display: none; }
     html:lang(pt-BR) #metodo .section-head p { display: none; }
-    #metodo .steps { gap: var(--s-4); margin-top: var(--s-5); }
+    :is(#metodo, #integracao) .steps { gap: var(--s-4); margin-top: var(--s-5); }
     .closing__links .grid > .footer__col { grid-column: span 6; }
     #solucoes .frame--split { --ratio: 150%; }
     #solucoes .stage > .shot-wrap { width: 900px; }
+  }
+  /* the narrowest phones: the closing button keeps its label inside the content edge in every language (M6-04) */
+  @media (max-width: 359px) {
+    .closing__cta .btn--xl.btn--wide { padding-inline: var(--s-3); }
+  }
+  /* the notification that comes in shows itself only once the ones under it have slid out of its place: while they
+     slide, two cards lay on each other for a quarter of a second, which is what the checker measured as a spill,
+     in more than half of the runs on a busy machine (M6-06). The one that leaves fades at once, as before. */
+  .ui-notify .ui-note { transition: transform 520ms var(--u-ease), opacity 200ms var(--u-ease) 260ms; }
+  .ui-notify .ui-note.is-leave { transition: transform 520ms var(--u-ease), opacity 360ms var(--u-ease); }
+  /* the closing button keeps its full size: in a short window the closing grows (rule below) instead of squeezing it (M6-07) */
+  .closing__cta.close--type > .btn--xl { flex-shrink: 0; }
+  /* 1280 and wider: a section keeps at least its screens and grows past them when its content needs more, as the kit
+     already lets it from 640 to 1279. At 1440x900 nothing changes; in a 1280x800 window the text of a section no
+     longer runs over the next one (M6-07). The hero keeps its one screen. */
+  @media (min-width: 1280px) {
+    main > :is(section, .section):not(.hero, .section--hero), footer.closing {
+      height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
+    }
+    :where(main > :is(section, .section):not(.hero, .section--hero), footer.closing) { display: flex; flex-direction: column; }
+    main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container), footer.closing > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
   }
 
 /* ------------------------------------------------------------------ the logo: ABX */
@@ -223,19 +244,3 @@
 
 /* a phone: the scene's two moved orders show their number only */
 @media (max-width: 767px) { .pl__x { display: none; } }
-
-  /* the notification that comes in waits until the previous card has cleared its position (M6-06) */
-  .ui-notify .ui-note { transition: transform 520ms var(--u-ease), opacity 200ms var(--u-ease) 260ms; }
-  .ui-notify .ui-note.is-leave { transition: transform 520ms var(--u-ease), opacity 360ms var(--u-ease); }
-
-  /* the closing button keeps its full size while the closing section grows (M6-07) */
-  .closing__cta.close--type > .btn--xl { flex-shrink: 0; }
-
-  /* wide desktop sections grow when their content needs more than one viewport (M6-07) */
-  @media (min-width: 1280px) {
-    main > :is(section, .section):not(.hero, .section--hero), footer.closing {
-      height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
-    }
-    :where(main > :is(section, .section):not(.hero, .section--hero), footer.closing) { display: flex; flex-direction: column; }
-    main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container), footer.closing > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
-  }

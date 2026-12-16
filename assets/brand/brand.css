@@ -1,0 +1,73 @@
+/* Agile Brax brand layer: green and gold lead. Loaded after assets/site.css, so these tokens win.
+   Tokens: DESIGN.md. Motion: transform and opacity only, 200-420 ms, reduced motion keeps colour and opacity. */
+
+:root {
+  --p-bg: #f6f3e4; --p-surface: #e4ecd8; --p-ink: #0d2a1e; --p-muted: #3e5a4c;
+  --p-accent: #f2b233; --p-accent-ink: #0d2a1e; --p-action: #14502f; --p-action-ink: #f6f3e4;
+  --p-inv-bg: #0d3324; --p-inv-surface: #15432f; --p-inv-ink: #f6f3e4; --p-inv-muted: #b5c7b8;
+  --p-inv-accent: #f2b233; --p-inv-accent-ink: #0d2a1e; --p-inv-action: #f2b233; --p-inv-action-ink: #0d2a1e;
+  --ground-bg: #d9e6cc; --ground-surface: #e8f0de; --ground-ink: #0d2a1e; --ground-muted: #3e5a4c; --ground-accent: #1d6b43;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-text: "Barlow", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --display-weight: 700;
+  --display-tracking: -0.01em;
+  --display-tracking-xl: -0.02em;
+  --display-stretch: 100%;
+  --line: #b7c8b5;
+  --line-strong: #6f8a78;
+}
+
+:root[data-theme="dark"] {
+  --p-bg: #0d3324; --p-surface: #15432f; --p-ink: #f6f3e4; --p-muted: #b5c7b8;
+  --p-accent: #f2b233; --p-accent-ink: #0d2a1e; --p-action: #f2b233; --p-action-ink: #0d2a1e;
+  --ground-bg: #14502f; --ground-surface: #1d6b43; --ground-ink: #f6f3e4; --ground-muted: #c7d6c8; --ground-accent: #f2b233;
+  --line: #2f5a45; --line-strong: #5d8270;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --p-bg: #0d3324; --p-surface: #15432f; --p-ink: #f6f3e4; --p-muted: #b5c7b8;
+    --p-accent: #f2b233; --p-accent-ink: #0d2a1e; --p-action: #f2b233; --p-action-ink: #0d2a1e;
+    --ground-bg: #14502f; --ground-surface: #1d6b43; --ground-ink: #f6f3e4; --ground-muted: #c7d6c8; --ground-accent: #f2b233;
+    --line: #2f5a45; --line-strong: #5d8270;
+    color-scheme: dark;
+  }
+}
+
+/* the hero is the planning board: forest ground, gold accent */
+.hero { background: var(--p-inv-bg); color: var(--p-inv-ink); --p-ink: #f6f3e4; --p-muted: #b5c7b8; }
+.hero h1 { color: var(--p-inv-ink); }
+.hero p, .hero .hero__lead, .hero__proof, .hero .t-label { color: #c7d6c8; }
+.hero .btn--secondary:hover { background: transparent; color: #f2b233; }
+.hero h1 em, .hero h1 .accent { color: var(--p-inv-accent); font-style: normal; }
+.hero .btn--primary { background: #f2b233; color: #0d2a1e; border-color: #f2b233; }
+.hero .btn--secondary { color: #f6f3e4; border-color: #6f8a78; }
+
+.sched .op--k { background: #14502f; color: #f6f3e4; }
+.sched .op--risk { background: #f2b233; color: #0d2a1e; }
+
+:focus-visible { outline: 3px solid #f2b233; outline-offset: 3px; border-radius: 4px; }
+
+/* ---- motion: purposeful, transform and opacity, one easing family ---- */
+@keyframes abx-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes abx-in   { from { opacity: 0; } to { opacity: 1; } }
+
+.hero__text > * { animation: abx-rise 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.hero__text > :nth-child(2) { animation-delay: 60ms; }
+.hero__text > :nth-child(3) { animation-delay: 120ms; }
+.hero__text > :nth-child(4) { animation-delay: 180ms; }
+.hero__art .ly-piece--main { animation: abx-rise 480ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both; }
+.hero__art .sched .op { animation: abx-in 260ms ease-out both; }
+
+.btn, .nav__link, .pillars a, .lang a { transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms, color 200ms, border-color 200ms; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0) scale(0.985); }
+.btn:hover .m-arrow { transform: translateX(3px); }
+.m-arrow { transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1); }
+.pillars a:hover { background: #f2b233; color: #0d2a1e; border-color: #f2b233; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__text > *, .hero__art .ly-piece--main, .hero__art .sched .op { animation: none !important; }
+  .btn, .m-arrow, .btn:hover, .btn:active, .btn:hover .m-arrow { transform: none !important; transition: color 200ms, background-color 200ms, border-color 200ms !important; }
+}

@@ -6,4 +6,4 @@ Audience: plant managers, production planners and operations and finance leads i
 
 Product truth (never change without the owner): the name Agile Brax and the ABX wordmark; the three service fronts (AI projects, planning and sequencing, management dashboards); the four own products and their one-line descriptions; the four-step method; the routes (`./`, `en/`, `es/`, `pitch/`), anchors and mailto contact; all copy in pt-BR, en and es.
 
-Anti-reference: generic consultancy cream-and-serif pages, the old Archivo-on-cream look, and the green-and-gold forest identity that replaced it.
+Anti-reference: generic consultancy cream-and-serif pages and the old Archivo-on-cream look.

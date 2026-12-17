@@ -36,12 +36,11 @@
 }
 
 /* the hero is the planning board: forest ground, gold accent */
-/* fixed forest, whatever the theme: site.css turns --p-inv-bg cream in dark mode, which left pale text on cream */
-.hero { background: #0d3324; color: #f6f3e4; --p-ink: #f6f3e4; --p-muted: #b5c7b8; }
-.hero h1 { color: #f6f3e4; }
+.hero { background: var(--p-inv-bg); color: var(--p-inv-ink); --p-ink: #f6f3e4; --p-muted: #b5c7b8; }
+.hero h1 { color: var(--p-inv-ink); }
 .hero p, .hero .hero__lead, .hero__proof, .hero .t-label { color: #c7d6c8; }
 .hero .btn--secondary:hover { background: transparent; color: #f2b233; }
-.hero h1 em, .hero h1 .accent { color: #f2b233; font-style: normal; }
+.hero h1 em, .hero h1 .accent { color: var(--p-inv-accent); font-style: normal; }
 .hero .btn--primary { background: #f2b233; color: #0d2a1e; border-color: #f2b233; }
 .hero .btn--secondary { color: #f6f3e4; border-color: #6f8a78; }
 
